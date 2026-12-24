@@ -1,0 +1,17 @@
+[package]
+name = "traffic-core"
+description = "The fixed-tick traffic step and the signal controller"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+traffic-contract = { path = "../traffic-contract" }
+# The platform-independent math of CONTRACT 18.23 (a pure-Rust port of musl; no_std). Pinned:
+# a new version may change the last bits, and so every vector.
+libm = { version = "=0.2.16", default-features = false }
+
+[dev-dependencies]
+# The harness of lane 2 (it depends on the contract crate only).
+traffic-bench = { path = "../traffic-bench" }

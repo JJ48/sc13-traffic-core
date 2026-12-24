@@ -1,0 +1,9 @@
+[package]
+name = "traffic-contract"
+description = "CONTRACT.md sections 2 to 6 as plain types and one interface"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]

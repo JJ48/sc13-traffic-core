@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+
+[profile.release]
+debug = 1
+
+# The deciding tests drive long simulated days: build them optimised.
+[profile.test]
+opt-level = 3
+debug-assertions = true
